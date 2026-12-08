@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1796723398|4822209';
+const CACHE_VERSION = '1796723943|6042285';
 /** @type {string} */
 const CACHE_PREFIX = '暴走英雄坛计算器-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
